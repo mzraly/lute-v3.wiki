@@ -41,6 +41,7 @@ All permutations of:
 
 ## CLI Guidelines
 
+1. TODO -- separate scripts, e.g. lute, lute-xxx, lute-yyy, or one script with subcommands like git?  The separate scripts approach makes additional capabilities discoverable with command-completion.  The subcommand approach makes them discoverable with `lute help` but provides a cluttered interface.
 1. Include a `--help` option for each command, ideally with examples.
 1. Use consistent CLI options -- For example, don't add a `--debug` option to one command and a `--verbose` option to another if they both do the same thing.
 1. Use exit codes to report CLI command status: 0 for success, 1 for command error, 129 or higher for termination by signal.
