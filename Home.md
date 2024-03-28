@@ -6,10 +6,11 @@ There are any number of activities a user might like to do without interacting d
 1. Get version and configuration data for a bug report
 1. Create a backup for export to another device
 1. Import a backup from another device
-1. Load a new story from a file or from the output of another command
+1. Load a new story from a file or URL or from the output of another command
 1. Load term entries from a file or the output of another command
 1. Export stories and terms and generate a list of most and/or least familiar terms
 1. Export a story and generate Anki cards, audio with https://pypi.org/project/gTTS/, etc.
+1. Run a cron job that checks usage statistics and sends a notification if there has been no recent activity.
 
 ## Interfaces
 
