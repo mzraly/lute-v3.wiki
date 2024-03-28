@@ -59,4 +59,5 @@ All permutations of:
 ## Random Other Stuff
 
 1. To install scripts, add entries to `project.scripts` section of `pyproject.toml`
+    1. Current script entry is `lute = "lute.main:start"` but lute/main.py only defines a `_start` method, what's going on?
 1. To install to current python environment (likely virtualenv) use `flit install` command (see https://flit.pypa.io/en/latest/cmdline.html)
